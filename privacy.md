@@ -4,16 +4,18 @@ title: "Today Years Old: Privacy Policy"
 
 # Today Years Old: Privacy Policy
 
-*Last updated: December 12, 2026*
+*Last updated: December 13, 2026*
 
 Today Years Old (the "App") is made by Tra Friesen, a sole proprietor in Everett, Washington, USA ("we", "us"). The short version: **the App works on your iPhone. We don't collect, receive, sell or share your photos, your children's information or your face data.** The one exception is when you choose to order a print or a photo book: then the print itself and your shipping details are sent so it can be made and delivered (see "Ordering prints and photo books" below).
 
 ## What stays on your iPhone
 To find matching photos, the App uses, **only on your device**:
-- **Your photo library**, with your permission. The App reads photos to find your children's faces. It never changes or deletes your photos.
+- **Your photo library**, with your permission. The App reads photos, and videos if you ask it to, to find your children's faces. It never changes or deletes them.
 - **Your children's nicknames, birthdays and colors**, which you type in.
 - **Face information**: for each face it finds, the App makes a "face fingerprint" (a list of numbers used to tell faces apart) and remembers where in which photo it was found. For some faces it also keeps a rough guess at how old the face looks, so grown-ups aren't mistaken for your children. This is created and kept on your iPhone only.
-- **Your choices**: corrections ("that's not Hazel"), names of other people you identify, photo dates you correct, photo book designs and captions, crops and settings.
+- **Videos**, only after you tap Find Kid Videos: the App then looks through the videos in your library, and new ones later, for your children's faces, and listens for sounds such as talking or laughter to pick the best moments. All of this happens on your iPhone. It saves face fingerprints, the kind of sounds heard, how much a child or a grown-up is talking, and how open mouths are, as labels and numbers. It doesn't write down what is said, and it doesn't keep recordings or copies of your videos.
+- **Videos you make in the App**: their names and settings, which moments of your videos they use, and the finished video file, until you delete the video.
+- **Your choices**: corrections ("that's not Hazel"), names of other people you identify, who is in which video, photo and video dates you correct, your favorites (which child and which photo, so the App can show them in your scrapbook and favorites book), photo book designs and captions, crops and settings.
 - **Small pictures of today's cards** for the Home Screen widget.
 - **Ultrasound photos**, only if you choose to add them: the App keeps its own smaller copies, without hidden details such as where or when they were taken, plus the weeks and scan date you enter. They are never used to find faces. You can remove one, or all of them, at any time.
 - **Your shipping address and e-mail**, if you've ordered a print, so the form is filled in next time.
@@ -29,8 +31,8 @@ This information is encrypted by iOS, is left out of iCloud and computer backups
 ## Things that involve Apple or others
 - **Purchases.** Premium is bought through Apple. Apple handles payment and tells the App, on your device, which plans are active. We don't receive your name, email or payment details. Apple's privacy policy applies to purchases.
 - **Notifications.** "New Latest moment" notifications are created on your iPhone, not sent from a server. You can turn them off in the App's Settings or in iOS Settings.
-- **Sharing.** When you share an image or a photo book PDF, it goes only where you choose to send it (for example Messages or a print shop). "Share or Save Original" shares your own photo as it is, with its hidden details, which can include where it was taken. That recipient's own privacy policy then applies.
-- **Photos in iCloud.** If your library uses iCloud Photos, iOS may download photos from Apple's iCloud while the App looks at them. That's between your device and Apple.
+- **Sharing.** When you share an image, a video or a photo book PDF, it goes only where you choose to send it (for example Messages or a print shop). "Share or Save Original" shares your own photo as it is, with its hidden details, which can include where it was taken. That recipient's own privacy policy then applies.
+- **Photos and videos in iCloud.** If your library uses iCloud Photos, iOS may download photos and videos from Apple's iCloud while the App looks at them or uses them. That's between your device and Apple.
 - **Beta testing.** If you test the App through Apple's TestFlight, Apple may share with us crash reports, usage information and feedback you choose to send, as described in Apple's TestFlight terms. The optional "Which Photo Is Better?" and "Help Improve Matching" tests can create results made of numbers only (no photos, names or faces), and they only reach us if you choose to send them.
 - **Email.** If you email us, we receive your email address and what you write, and use them only to reply.
 
